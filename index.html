@@ -240,29 +240,79 @@ html.js .reveal.visible{opacity:1;transform:none}
  </div>
 </section>
 </main>
-<footer>Буду рада пройти этот путь вместе с вами<small>@astadj · 2027</small></footer>
+
+<footer>Буду рада пройти этот путь вместе с вами
+  <small>@astadj · 2027</small>
+</footer>
+
 <script>
 document.documentElement.classList.add('js');
-const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+<style>
+.sparkle {
+  position: fixed;
+  pointer-events: none;
+  z-index: 999999;
+  color: #FFFF00;
+  font-size: 25px;
+  font-weight: bold;
+  text-shadow:
+    0 0 6px #FFFF00,
+    0 0 15px #FFD700,
+    0 0 25px #FFB800;
+  animation: sparkle-fly 1s ease-out forwards;
+}
+
+@keyframes sparkle-fly {
+  0% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.2) rotate(0deg);
+  }
+  100% {
+    opacity: 0;
+    transform:
+      translate(calc(-50% + var(--dx)), calc(-50% + var(--dy)))
+      scale(0)
+      rotate(180deg);
+  }
+}
+</style>
+
 <script>
 document.addEventListener('click', function(event) {
-  const symbols = ['✦', '✧', '⋆'];
+  const symbols = ['✦', '✧', '⋆', '✦', '✧'];
 
-  for (let i = 0; i < 9; i++) {
+  for (let i = 0; i < 18; i++) {
     const star = document.createElement('span');
+
     star.className = 'sparkle';
     star.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
     star.style.left = event.clientX + 'px';
     star.style.top = event.clientY + 'px';
-    star.style.setProperty('--dx', (Math.random() - 0.5) * 90 + 'px');
-    star.style.setProperty('--dy', (Math.random() - 0.5) * 90 + 'px');
+
+    star.style.setProperty('--dx', (Math.random() - 0.5) * 120 + 'px');
+    star.style.setProperty('--dy', (Math.random() - 0.5) * 120 + 'px');
 
     document.body.appendChild(star);
-    setTimeout(() => star.remove(), 900);
+
+    setTimeout(() => star.remove(), 1000);
   }
 });
 </script>
+
 </body>
 </html>
+
