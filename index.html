@@ -173,9 +173,41 @@ html.js .reveal.visible{opacity:1;transform:none}
 <section>
  <div class="wrap">
   <div class="section-head reveal"><div class="eyebrow">Первый поток</div><h2>Небольшая группа —<br>больше внимания</h2><p>Присоединяйтесь к первому потоку практикума.</p></div>
+  
+<section>
+ <div class="wrap">
+  <div class="section-head reveal">
+   <div class="eyebrow">Небольшой знак благодарности</div>
+   <h2>Подарки участницам</h2>
+   <p>Мы подготовили особенные подарки, чтобы отметить ваши старания и стремление к благим изменениям.</p>
+  </div>
+
+  <div class="benefits">
+   <div class="benefit reveal">
+    <strong>01</strong>
+    <span>Самой активной участнице — подарочный сертификат Ozon или Wildberries.</span>
+   </div>
+   <div class="benefit reveal">
+    <strong>02</strong>
+    <span>Каждой участнице — электронная книга «Прекрасные имена Всевышнего».</span>
+   </div>
+   <div class="benefit reveal">
+    <strong>03</strong>
+    <span>Каждой участнице — электронный помощник «Как провести Рамадан».</span>
+   </div>
+   <div class="benefit reveal">
+    <strong>04</strong>
+    <span>Каждой участнице — сертификат на скидку в следующих марафонах ASTADJ.</span>
+   </div>
+  </div>
+  <p style="text-align:center; margin-top:30px; color:var(--muted);">
+   Главный подарок — благие привычки, которые останутся с тобой и после практикума.
+  </p>
+ </div>
+</section>
   <div class="benefits">
    <div class="benefit reveal"><strong>10</strong><span>участниц в первом потоке</span></div>
-   <div class="benefit reveal"><strong>3+</strong><span>подарка участницам</span></div>
+   <div class="benefit reveal"><strong>4</strong><span>видов подарка всем участнцам</span></div>
    <div class="benefit reveal"><strong>07.01</strong><span>дата начала · 2027</span></div>
   </div>
  </div>
@@ -213,6 +245,71 @@ html.js .reveal.visible{opacity:1;transform:none}
 document.documentElement.classList.add('js');
 const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+<style>
+  .sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 99999;
+    color: #c9a66b;
+    font-size: 15px;
+    animation: sparkle-fly 0.85s ease-out forwards;
+    transform: translate(-50%, -50%);
+  }
+
+  @keyframes sparkle-fly {
+    0% {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
+    }
+    25% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+      transform:
+        translate(
+          calc(-50% + var(--dx)),
+          calc(-50% + var(--dy))
+        )
+        scale(0)
+        rotate(160deg);
+    }
+  }
+</style>
+
+<script>
+(function () {
+  const symbols = ['✦', '✧', '⋆', '·'];
+
+  function createSparkles(x, y) {
+    for (let i = 0; i < 7; i++) {
+      const sparkle = document.createElement('span');
+
+      sparkle.className = 'sparkle';
+      sparkle.textContent =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+      const angle = Math.random() * Math.PI * 2;
+      const distance = 15 + Math.random() * 35;
+
+      sparkle.style.left = x + 'px';
+      sparkle.style.top = y + 'px';
+      sparkle.style.setProperty('--dx',
+        Math.cos(angle) * distance + 'px');
+      sparkle.style.setProperty('--dy',
+        Math.sin(angle) * distance + 'px');
+
+      document.body.appendChild(sparkle);
+
+      setTimeout(() => sparkle.remove(), 900);
+    }
+  }
+
+  document.addEventListener('pointerdown', function (event) {
+    createSparkles(event.clientX, event.clientY);
+  }, { passive: true });
+})();
 </script>
 </body>
 </html>
