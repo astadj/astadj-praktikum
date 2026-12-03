@@ -245,71 +245,24 @@ html.js .reveal.visible{opacity:1;transform:none}
 document.documentElement.classList.add('js');
 const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
-</script>
-<style>
-  .sparkle {
-    position: fixed;
-    pointer-events: none;
-    z-index: 99999;
-    color: #c9a66b;
-    font-size: 15px;
-    animation: sparkle-fly 0.85s ease-out forwards;
-    transform: translate(-50%, -50%);
-  }
-
-  @keyframes sparkle-fly {
-    0% {
-      opacity: 0;
-      transform: translate(-50%, -50%) scale(0.3) rotate(0deg);
-    }
-    25% {
-      opacity: 1;
-    }
-    100% {
-      opacity: 0;
-      transform:
-        translate(
-          calc(-50% + var(--dx)),
-          calc(-50% + var(--dy))
-        )
-        scale(0)
-        rotate(160deg);
-    }
-  }
-</style>
-
 <script>
-(function () {
-  const symbols = ['✦', '✧', '⋆', '·'];
+document.addEventListener('click', function(event) {
+  const symbols = ['✦', '✧', '⋆'];
 
-  function createSparkles(x, y) {
-    for (let i = 0; i < 7; i++) {
-      const sparkle = document.createElement('span');
+  for (let i = 0; i < 9; i++) {
+    const star = document.createElement('span');
+    star.className = 'sparkle';
+    star.textContent = symbols[Math.floor(Math.random() * symbols.length)];
 
-      sparkle.className = 'sparkle';
-      sparkle.textContent =
-        symbols[Math.floor(Math.random() * symbols.length)];
+    star.style.left = event.clientX + 'px';
+    star.style.top = event.clientY + 'px';
+    star.style.setProperty('--dx', (Math.random() - 0.5) * 90 + 'px');
+    star.style.setProperty('--dy', (Math.random() - 0.5) * 90 + 'px');
 
-      const angle = Math.random() * Math.PI * 2;
-      const distance = 15 + Math.random() * 35;
-
-      sparkle.style.left = x + 'px';
-      sparkle.style.top = y + 'px';
-      sparkle.style.setProperty('--dx',
-        Math.cos(angle) * distance + 'px');
-      sparkle.style.setProperty('--dy',
-        Math.sin(angle) * distance + 'px');
-
-      document.body.appendChild(sparkle);
-
-      setTimeout(() => sparkle.remove(), 900);
-    }
+    document.body.appendChild(star);
+    setTimeout(() => star.remove(), 900);
   }
-
-  document.addEventListener('pointerdown', function (event) {
-    createSparkles(event.clientX, event.clientY);
-  }, { passive: true });
-})();
+});
 </script>
 </body>
 </html>
