@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#FAF7F1">
+
+<meta name="description" content="Исламский практикум «Постоянство в малом 1.0». Старт 07.01.2027. Первый поток — 10 участниц.">
+<link rel="canonical" href="https://astadj.github.io/astadj-praktikum/">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Постоянство в малом 1.0 — @astadj">
+<meta property="og:description" content="Исламский практикум «Постоянство в малом 1.0». Старт 07.01.2027.">
+<meta property="og:url" content="https://astadj.github.io/astadj-praktikum/">
+<meta property="og:image" content="https://astadj.github.io/astadj-praktikum/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<title>Постоянство в малом 1.0 — @astadj</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Onest:wght@300;400;500;600;700&family=Unbounded:wght@400;500;600&display=swap');
+:root{--milk:#FAF7F1;--cream:#F8F3EB;--white:#fff;--champ:#EDE3D6;--sage:#E8EBDD;--coffee:#66513F;--text:#796957;--muted:#A39483;--line:#D8CBB9;--gold:#C5A779;--sage2:#A8AE91;--sand:#EAD8C3;--terra:#CC9D91}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--milk);color:var(--text);font-family:'Onest',sans-serif;font-weight:400;line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;z-index:5;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,calc(100% - 48px));margin:auto}
+.eyebrow{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:600}
+h1,h2,h3,p{margin-top:0}
+h1,h2,.serif{font-family:'Cormorant Garamond',serif;color:var(--coffee);font-weight:500}
+h1{font-size:clamp(54px,8vw,104px);line-height:.91;letter-spacing:-.045em;margin:20px 0}
+h2{font-size:clamp(42px,5.5vw,68px);line-height:1.02;letter-spacing:-.025em;margin:14px 0 20px}
+h3{font-size:19px;color:var(--coffee);font-weight:500}
+p{font-size:15px}
+header{padding:24px 0;position:absolute;top:0;left:0;right:0;z-index:2}
+.nav{display:flex;justify-content:space-between;align-items:center}
+.brand{font-family:'Unbounded',sans-serif;font-size:12px;letter-spacing:.08em;color:var(--coffee)}
+.nav a:last-child{font-size:12px;border-bottom:1px solid var(--gold);padding-bottom:4px}
+.hero{min-height:790px;padding:118px 0 80px;display:grid;align-items:center;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #E5D7C5;border-radius:50%;pointer-events:none}
+.hero:before{width:560px;height:560px;right:-170px;top:90px;opacity:.48}
+.hero:after{width:330px;height:330px;left:-180px;bottom:15px;opacity:.55}
+.hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:46px;align-items:center;position:relative;z-index:1}
+.hero-copy{padding:30px 0}
+.hero-copy .eyebrow{display:flex;align-items:center;gap:12px}
+.hero-copy .eyebrow:before{content:"";width:34px;height:1px;background:var(--gold)}
+h1 span{display:block;font-family:'Unbounded',sans-serif;font-size:.29em;letter-spacing:.04em;line-height:1.5;margin:0 0 13px;color:var(--muted);font-weight:400}
+.hero-sub{font-size:17px;max-width:440px;margin:26px 0 30px;color:var(--text)}
+.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 30px}
+.pill{background:var(--white);border:1px solid var(--line);border-radius:100px;padding:8px 14px;font-size:12px;color:var(--coffee)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 23px;border-radius:100px;background:var(--gold);color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;transition:.25s;box-shadow:0 8px 22px #C5A77930}
+.btn:hover{background:#B99769;transform:translateY(-2px)}
+.btn.light{background:var(--white);color:var(--coffee);border:1px solid var(--line);box-shadow:none}
+.hero-art{position:relative;max-width:520px;margin:auto}
+.hero-art:before{content:"";position:absolute;inset:5% -5% -5% 5%;border:1px solid var(--gold);border-radius:50%;opacity:.65}
+.hero-art img{width:100%;height:auto;display:block;border-radius:50%;position:relative;box-shadow:0 24px 65px #8B72521c}
+.floating-note{position:absolute;right:-18px;bottom:9%;background:#fffdf9;border:1px solid var(--line);border-radius:18px;padding:14px 19px;box-shadow:0 12px 30px #6b58401a;font-family:'Cormorant Garamond',serif;font-size:21px;color:var(--coffee)}
+section{padding:105px 0;position:relative}
+.section-head{max-width:650px;margin:0 auto 48px;text-align:center}
+.section-head p{max-width:520px;margin:0 auto;color:var(--muted)}
+.intro{background:var(--cream)}
+.intro-card{background:var(--white);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,58px);display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;box-shadow:0 20px 60px #7c654011}
+.intro-card .big-num{font-family:'Cormorant Garamond',serif;font-size:clamp(90px,13vw,160px);line-height:.8;color:var(--sand);text-align:center}
+.intro-card p{max-width:450px}
+.feature-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:22px}
+.feature{background:var(--cream);border-radius:20px;padding:23px;border:1px solid #E9DED0}
+.feature .number{font-family:'Cormorant Garamond',serif;color:var(--gold);font-size:36px}
+.feature p{font-size:13px;margin:5px 0 0}
+.habits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.habit{padding:25px 24px;background:var(--white);border:1px solid var(--line);border-radius:22px;min-height:150px;transition:transform .3s,box-shadow .3s}
+.habit:hover{transform:translateY(-4px);box-shadow:0 15px 32px #6b584014}
+.habit .mark{width:32px;height:32px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-family:'Cormorant Garamond',serif;font-size:19px;margin-bottom:16px}
+.habit h3{margin-bottom:5px}
+.habit p{font-size:13px;color:var(--muted);margin:0}
+.trackers{background:var(--cream)}
+.tracker-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.tracker-card{background:var(--white);border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 14px 35px #6b58400b}
+.tracker-card img{width:100%;height:auto;display:block;border-radius:12px}
+.tracker-card p{text-align:center;margin:15px 0 0;font-size:13px;color:var(--muted)}
+.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.benefit{background:var(--white);border-radius:24px;border:1px solid var(--line);padding:30px 26px;text-align:center}
+.benefit strong{display:block;font-family:'Cormorant Garamond',serif;font-size:58px;font-weight:500;color:var(--gold);line-height:1.1}
+.benefit span{font-size:13px;color:var(--muted)}
+.price-area{background:#F4EEE5}
+.price-card{max-width:780px;margin:auto;background:var(--white);border:1px solid var(--line);border-radius:30px;padding:clamp(30px,5vw,58px);text-align:center;position:relative;overflow:hidden}
+.price-card:after{content:"✧";position:absolute;right:25px;top:8px;color:#EAD8C3;font-size:80px}
+.price{font-family:'Cormorant Garamond',serif;font-size:76px;color:var(--coffee);line-height:1.05;margin:12px 0 4px}
+.discount{display:inline-block;background:var(--sage);border-radius:100px;padding:9px 16px;font-size:13px;color:var(--coffee);margin:10px 0 22px}
+.price-note{font-size:13px;color:var(--muted);margin-bottom:26px}
+.contact{padding:110px 0 70px}
+.contact-card{background:var(--cream);border:1px solid var(--line);border-radius:32px;padding:clamp(32px,6vw,72px);text-align:center;position:relative;overflow:hidden}
+.contact-card:before,.contact-card:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #DCCCB6;border-radius:50%;opacity:.55}
+.contact-card:before{left:-105px;top:-85px}.contact-card:after{right:-105px;bottom:-105px}
+.contact-card>*{position:relative;z-index:1}
+.limit{display:inline-block;background:var(--sage);padding:8px 16px;border-radius:100px;font-size:12px;color:var(--coffee);margin:4px 0 18px}
+.contact-card p{max-width:570px;margin:0 auto 14px}
+.contact-price{font-family:'Cormorant Garamond',serif;font-size:52px;color:var(--coffee);margin:15px 0 0}
+.contact-discount{font-size:13px;color:var(--muted);margin-bottom:25px!important}
+.contact-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{text-align:center;padding:20px 20px 45px;color:var(--muted);font-family:'Cormorant Garamond',serif;font-size:24px}
+footer small{display:block;font-family:'Onest',sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:12px}
+.reveal{opacity:1;transform:none}html.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+html.js .reveal.visible{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+@media(max-width:800px){.hero{min-height:auto;padding:100px 0 65px}.hero-grid{grid-template-columns:1fr;gap:25px}.hero-copy{text-align:center;padding:25px 0 0}.hero-copy .eyebrow{justify-content:center}.hero-sub{margin-left:auto;margin-right:auto}.hero-meta{justify-content:center}.hero-art{width:min(84%,430px)}.floating-note{right:-8px;font-size:17px}.intro-card{grid-template-columns:1fr;gap:20px}.intro-card .big-num{font-size:110px}.feature-list{grid-template-columns:1fr}.habits-grid{grid-template-columns:repeat(2,1fr)}section{padding:75px 0}.tracker-grid{grid-template-columns:1fr;max-width:560px;margin:auto}.benefits{gap:10px}.benefit{padding:22px 10px}.benefit strong{font-size:46px}}
+@media(max-width:520px){.wrap{width:min(100% - 34px,1120px)}.nav a:last-child{font-size:11px}.brand{font-size:10px}.hero h1{font-size:58px}.hero-sub{font-size:15px}.hero-art{width:90%}.habits-grid{grid-template-columns:1fr}.habit{min-height:unset}.benefits{grid-template-columns:1fr}.benefit{display:flex;align-items:center;justify-content:center;gap:15px;text-align:left}.benefit strong{font-size:42px}.contact-actions{flex-direction:column;align-items:stretch}.contact-actions .btn{width:100%}.contact-card{padding:34px 22px}.price{font-size:64px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#top">@astadj</a><a href="#contact">Записаться на практикум ↗</a></div></header>
+<main id="top">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="eyebrow">Практикум · 2027</div>
+   <h1><span>Путь маленьких шагов</span>Постоянство<br>в малом <i>1.0</i></h1>
+   <p class="hero-sub">Небольшие ежедневные действия, которые помогают постепенно выстраивать полезные привычки и сохранять постоянство.</p>
+   <div class="hero-meta"><span class="pill">Старт · 07.01.2027</span><span class="pill">Первый поток · 10 участниц</span></div>
+   <a class="btn" href="https://www.instagram.com/astadj_?gwpx=MWxtOG03d2xheTBudg%3D%3D&utm_source=qr" target="_blank" rel="noopener">Написать <span>↗</span></a>
+  </div>
+  <div class="hero-art"><img src="images/cover.webp" alt="Обложка практикума «Постоянство в малом 1.0»"><div class="floating-note">Шаг за шагом</div></div>
+ </div>
+</section>
+<section class="intro">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">О практикуме</div><h2>Постоянство<br>в малом 1.0</h2><p>Практикум о бережном внедрении полезных привычек — без спешки, с вниманием к ежедневным маленьким шагам.</p></div>
+  <div class="intro-card reveal"><div class="big-num">01</div><div><div class="eyebrow">Главная идея</div><h3>Малое, но регулярное</h3><p>Сосредоточимся на привычках, которые можно постепенно включать в повседневную жизнь. Важно не стремиться к идеальному дню, а возвращаться к выбранному пути и продолжать.</p></div></div>
+  <div class="feature-list reveal">
+   <div class="feature"><div class="number">01</div><h3>Постепенность</h3><p>Внедрять привычки небольшими шагами.</p></div>
+   <div class="feature"><div class="number">02</div><h3>Постоянство</h3><p>Отмечать ежедневное старание в трекере.</p></div>
+   <div class="feature"><div class="number">03</div><h3>Поддержка</h3><p>Проходить этот путь вместе с участницами потока.</p></div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Наши ориентиры</div><h2>Цели участниц</h2><p>Выбрать посильный ритм и шаг за шагом укреплять полезные привычки.</p></div>
+  <div class="habits-grid">
+   <article class="habit reveal"><div class="mark">✧</div><h3>Регулярность</h3><p>Учиться возвращаться к привычкам день за днём.</p></article>
+   <article class="habit reveal"><div class="mark">✧</div><h3>Осознанность</h3><p>Замечать маленькие действия и свой прогресс.</p></article>
+   <article class="habit reveal"><div class="mark">✧</div><h3>Бережный темп</h3><p>Двигаться постепенно, не перегружая себя.</p></article>
+  </div>
+ </div>
+</section>
+<section class="intro">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Ежедневные шаги</div><h2>Привычки, которые будем внедрять</h2><p>В трекерах предусмотрены отметки для духовных и повседневных привычек.</p></div>
+  <div class="habits-grid">
+   <article class="habit reveal"><div class="mark">01</div><h3>Утренние азкары</h3><p>Ежедневная отметка в трекере.</p></article>
+   <article class="habit reveal"><div class="mark">02</div><h3>Вечерние азкары</h3><p>Ежедневная отметка в трекере.</p></article>
+   <article class="habit reveal"><div class="mark">03</div><h3>Истигфар</h3><p>Отмечаем выполнение в течение дня.</p></article>
+   <article class="habit reveal"><div class="mark">04</div><h3>Чтение Корана</h3><p>Выделяем время для чтения.</p></article>
+   <article class="habit reveal"><div class="mark">05</div><h3>Сура «Аль-Мульк»</h3><p>Отдельная отметка в трекере.</p></article>
+   <article class="habit reveal"><div class="mark">06</div><h3>Физическая активность</h3><p>Небольшое движение в повседневной жизни.</p></article>
+   <article class="habit reveal"><div class="mark">07</div><h3>Вода</h3><p>Следим за привычкой пить воду.</p></article>
+   <article class="habit reveal"><div class="mark">08</div><h3>Бонусное задание</h3><p>Дополнительные звёздочки за выполнение.</p></article>
+  </div>
+ </div>
+</section>
+<section class="trackers">
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Материалы практикума</div><h2>Трекеры привычек</h2><p>Два варианта трекера помогут отмечать выполнение привычек и видеть свой путь.</p></div>
+  <div class="tracker-grid">
+   <div class="tracker-card reveal"><img src="images/tracker-1.webp" alt="Трекер привычек — вариант 1"><p>Трекер привычек · вариант 1</p></div>
+   <div class="tracker-card reveal"><img src="images/tracker-2.webp" alt="Трекер привычек — вариант 2"><p>Трекер привычек · вариант 2</p></div>
+  </div>
+ </div>
+</section>
+<section>
+ <div class="wrap">
+  <div class="section-head reveal"><div class="eyebrow">Первый поток</div><h2>Небольшая группа —<br>больше внимания</h2><p>Присоединяйтесь к первому потоку практикума.</p></div>
+  <div class="benefits">
+   <div class="benefit reveal"><strong>10</strong><span>участниц в первом потоке</span></div>
+   <div class="benefit reveal"><strong>3+</strong><span>подарка участницам</span></div>
+   <div class="benefit reveal"><strong>07.01</strong><span>дата начала · 2027</span></div>
+  </div>
+ </div>
+</section>
+<section class="price-area">
+ <div class="wrap">
+  <div class="price-card reveal">
+   <div class="eyebrow">Участие в практикуме</div><h2>Стоимость</h2>
+   <div class="price">790 ₽</div>
+   <div class="discount">Для первой участницы · скидка 20% · 632 ₽</div>
+   <p class="price-note">Первый поток · количество мест ограничено</p>
+   <a class="btn" href="#contact">Хочу присоединиться ↗</a>
+  </div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="contact-card reveal">
+   <div class="eyebrow">Запись открыта</div><h2>Начнём этот путь вместе?</h2>
+   <span class="limit">Всего 10 мест</span>
+   <p>В первом потоке предусмотрено всего 10 мест. Количество участниц ограничено. Если хотите присоединиться к практикуму, напишите мне.</p>
+   <div class="contact-price">790 ₽</div>
+   <p class="contact-discount">Для первой участницы — скидка 20% (632 ₽)</p>
+   <div class="contact-actions">
+    <a class="btn" href="https://t.me/tanzi945" target="_blank" rel="noopener">Написать в Telegram ↗</a>
+    <a class="btn light" href="https://www.instagram.com/astadj_?gwpx=MWxtOG03d2xheTBudg%3D%3D&utm_source=qr" target="_blank" rel="noopener">Написать в Direct ↗</a>
+    <a class="btn light" href="mailto:asabaevatanzi@gmail.com">Написать на почту ↗</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+<footer>Буду рада пройти этот путь вместе с вами<small>@astadj · 2027</small></footer>
+<script>
+document.documentElement.classList.add('js');
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
